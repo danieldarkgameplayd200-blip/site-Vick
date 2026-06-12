@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#080611" />
+  <title>Vick ✦ Nosso Cantinho Neon</title>
+  <link rel="preload" as="image" href="assets/img/foto-01.webp">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="noise"></div>
+  <div class="bg-orb orb-one"></div>
+  <div class="bg-orb orb-two"></div>
+  <div class="bg-grid"></div>
+
+  <div class="intro" id="intro">
+    <div class="intro-card">
+      <span class="eyebrow">feito com carinho</span>
+      <h1>Para a Vick</h1>
+      <p>Um cantinho neon para uma pessoa que deixa até a distância parecer menor.</p>
+      <button id="enterBtn" class="main-btn">Entrar e tocar música</button>
+      <small>Se o som não começar, é só apertar o player depois.</small>
+    </div>
+  </div>
+
+  <audio id="bgMusic" loop preload="auto">
+    <source src="assets/audio/musica-vick.mp3" type="audio/mpeg">
+    Seu navegador não suporta áudio HTML5.
+  </audio>
+
+  <header class="topbar">
+    <a href="#home" class="brand">Vick<span>Neon</span></a>
+    <nav>
+      <a href="#sobre">Sobre</a>
+      <a href="#galeria">Fotos</a>
+      <a href="#carta">Carta</a>
+    </nav>
+  </header>
+
+  <main id="home">
+    <section class="hero section">
+      <div class="hero-text reveal">
+        <span class="eyebrow">minha melhor amiga • minha conexão</span>
+        <h1>Vick, você é uma das partes mais bonitas da minha vida.</h1>
+        <p>
+          Mesmo que por enquanto seja tudo por tela, tem gente que consegue chegar perto sem precisar estar do lado.
+          Você é exatamente esse tipo de pessoa: leve, intensa, única e importante de um jeito que eu nem sempre sei explicar.
+        </p>
+        <div class="hero-actions">
+          <a class="main-btn" href="#carta">Ler o que eu escrevi</a>
+          <a class="ghost-btn" href="#galeria">Ver nossas memórias</a>
+        </div>
+      </div>
+      <div class="hero-photo reveal delay">
+        <div class="photo-frame">
+          <img src="assets/img/foto-01.webp" alt="Foto da Vick em destaque">
+        </div>
+        <div class="floating-note note-one">amizade que parece casa</div>
+        <div class="floating-note note-two">perto, mesmo longe</div>
+      </div>
+    </section>
+
+    <section id="sobre" class="section split">
+      <div class="glass-card reveal">
+        <span class="card-number">01</span>
+        <h2>Sobre você</h2>
+        <p>
+          Você tem esse jeito de virar assunto favorito sem nem tentar. Às vezes é uma conversa boba,
+          às vezes é um desabafo, às vezes é só a tua presença ali na tela… e mesmo assim já muda meu dia.
+        </p>
+      </div>
+      <div class="glass-card reveal delay">
+        <span class="card-number">02</span>
+        <h2>Sobre nós</h2>
+        <p>
+          A gente é colado de um jeito difícil de explicar. Tem intimidade, parceria, risada, cuidado e uma conexão
+          que parece coisa de quem se conhece há muito mais tempo. Não precisa forçar nada: simplesmente acontece.
+        </p>
+      </div>
+      <div class="glass-card reveal delay-two">
+        <span class="card-number">03</span>
+        <h2>Sobre o futuro</h2>
+        <p>
+          Um dia a tela vai deixar de ser o meio do caminho. Eu acredito muito que ainda vai chegar o momento de te ver de perto,
+          rir olhando nos olhos e transformar tudo isso em memória real.
+        </p>
+      </div>
+    </section>
+
+    <section class="section vibe">
+      <div class="section-title reveal">
+        <span class="eyebrow">nossa vibe</span>
+        <h2>Não é sobre exagero. É sobre verdade.</h2>
+        <p>Tem coisa que não precisa de legenda enorme para ser especial. Basta existir e fazer sentido.</p>
+      </div>
+      <div class="vibe-grid">
+        <article class="vibe-card reveal">
+          <h3>Você me faz bem</h3>
+          <p>Daqueles bens tranquilos, que chegam no meio do caos e dão uma acalmada em tudo.</p>
+        </article>
+        <article class="vibe-card reveal delay">
+          <h3>Eu confio em você</h3>
+          <p>Porque com você eu sinto liberdade de ser eu, falar besteira, ser intenso e ainda assim ser entendido.</p>
+        </article>
+        <article class="vibe-card reveal delay-two">
+          <h3>Eu quero te ver vencer</h3>
+          <p>De verdade. Quero ver você feliz, vivendo coisas boas e percebendo o quanto você é incrível.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="galeria" class="section gallery-section">
+      <div class="section-title reveal">
+        <span class="eyebrow">galeria neon</span>
+        <h2>Algumas versões da pessoa que eu adoro.</h2>
+        <p>Cada foto aqui tem um brilho próprio. Igual você.</p>
+      </div>
+      <div class="gallery reveal">
+          <button class="photo-card" type="button" data-full="assets/img/foto-01.webp" aria-label="Abrir foto 1">
+            <img src="assets/img/foto-01-thumb.webp" alt="Foto especial da Vick 1" loading="lazy">
+          </button>
+          <button class="photo-card" type="button" data-full="assets/img/foto-02.webp" aria-label="Abrir foto 2">
+            <img src="assets/img/foto-02-thumb.webp" alt="Foto especial da Vick 2" loading="lazy">
+          </button>
+          <button class="photo-card" type="button" data-full="assets/img/foto-03.webp" aria-label="Abrir foto 3">
+            <img src="assets/img/foto-03-thumb.webp" alt="Foto especial da Vick 3" loading="lazy">
+          </button>
+          <button class="photo-card" type="button" data-full="assets/img/foto-04.webp" aria-label="Abrir foto 4">
+            <img src="assets/img/foto-04-thumb.webp" alt="Foto especial da Vick 4" loading="lazy">
+          </button>
+          <button class="photo-card" type="button" data-full="assets/img/foto-05.webp" aria-label="Abrir foto 5">
+            <img src="assets/img/foto-05-thumb.webp" alt="Foto especial da Vick 5" loading="lazy">
+          </button>
+      </div>
+    </section>
+
+    <section id="carta" class="section letter-section">
+      <div class="letter reveal">
+        <span class="eyebrow">uma carta simples</span>
+        <h2>Vick, lê isso com calma.</h2>
+        <p>
+          Eu não queria fazer algo exagerado demais, porque o que eu sinto por você não precisa virar cena de filme para ser bonito.
+          É mais natural que isso. É no jeito que eu gosto de conversar contigo, no quanto eu me sinto próximo mesmo estando longe,
+          e nessa certeza estranha de que você virou uma das minhas pessoas favoritas.
+        </p>
+        <p>
+          Você é minha melhor amiga, mas às vezes parece mais que isso pela intimidade que a gente tem. A gente se entende,
+          se provoca, se cuida, dá risada e cria uma conexão que, sinceramente, eu não trocaria por quase nada.
+        </p>
+        <p>
+          Eu amo muito você. Não de um jeito pesado, nem cobrando nada, mas de um jeito bonito: querendo teu bem,
+          torcendo por você e guardando carinho em cada conversa nossa. Mesmo que hoje seja por tela, eu sinto que isso é real.
+        </p>
+        <p>
+          E daqui uns anos, quando a gente finalmente se encontrar, eu espero que a gente olhe para trás e pense:
+          “valeu a pena esperar”. Até lá, eu continuo aqui, do teu lado do jeito que dá, mas sempre de verdade.
+        </p>
+        <strong>— Daniel</strong>
+      </div>
+    </section>
+
+    <section class="section promise reveal">
+      <h2>Quando a gente se encontrar...</h2>
+      <p>
+        Eu quero que não pareça um começo estranho, mas uma continuação do que a gente já é hoje:
+        duas pessoas que se encontraram antes mesmo de estarem no mesmo lugar.
+      </p>
+    </section>
+  </main>
+
+  <div class="music-player" aria-label="Controle de música">
+    <button id="playToggle" aria-label="Tocar ou pausar música">▶</button>
+    <div class="track-info">
+      <strong>música de fundo</strong>
+      <span id="musicStatus">pausada</span>
+    </div>
+    <input id="volume" type="range" min="0" max="1" step="0.01" value="0.55" aria-label="Volume da música">
+  </div>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="close-lightbox" id="closeLightbox" aria-label="Fechar foto">×</button>
+    <img id="lightboxImg" src="" alt="Foto ampliada da Vick">
+  </div>
+
+  <footer>
+    <p>Feito para a Vick, com carinho, neon e verdade.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
